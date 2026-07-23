@@ -1,0 +1,23 @@
+{
+    "name": "e-weaver/job-queue",
+    "description": "A lightweight background job queue for PHP with File and Redis drivers.",
+    "type": "library",
+    "require": {
+        "php": ">=7.4.0"
+    },
+    "require-dev": {
+        "predis/predis": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eweaver\\JobQueue\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "e-weaver",
+            "email": "developer@eweaver.in"
+        }
+    ],
+    "minimum-stability": "stable"
+}
